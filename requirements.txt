@@ -1,0 +1,9 @@
+fastapi
+toml
+uvicorn
+phidata
+groq
+qdrant-client
+python-dotenv
+gunicorn
+jinja2
